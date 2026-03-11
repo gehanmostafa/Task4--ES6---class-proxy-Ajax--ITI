@@ -16,7 +16,7 @@ var handler = {
   },
   set(target, prop, value) {
 
-    if (!(prop in target)) {
+    if (!(target.hasOwnProperty(prop))) {
       throw ` Cannot add new property "${prop}". Only (name, address, age) are allowed.`;
     }
 
@@ -46,3 +46,17 @@ var handler = {
     return true;
   },
 };
+const objProxy = new Proxy(obj, handler);
+
+objProxy.name = "jehankk";
+console.log(objProxy.name);
+// objProxy.name = "Ali";
+// console.log(objProxy.name);
+objProxy.age = 30;
+console.log(objProxy.age);
+
+
+objProxy.address = "Cairo, Egypt";
+console.log(objProxy.address);
+objProxy.email = "geej@jksk.com";
+
