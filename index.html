@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task4</title>
+    <style>
+
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+        label {
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        select {
+            padding: 5px;
+            margin-right: 20px;
+            min-width: 150px;
+        }
+    </style>
+</head>
+<body>
+<canvas id="myCanvas" width="800" height="400" style="border:1px solid #000;"></canvas>
+    <h2>Cascading Select Menus</h2>
+
+    <label for="bandSelect">Band:</label>
+    <select id="bandSelect">
+        <option value="">Please select</option>
+    </select>
+
+    <label for="artistSelect">Artist:</label>
+    <select id="artistSelect">
+        <option value="">Please select</option>
+    </select>
+
+
+    <script src="script.js"></script>
+    <script src="ajax.js"></script>
+
+
+</body>
+</html>
